@@ -1,0 +1,457 @@
+<!DOCTYPE HTML>
+<!--
+  Helios by HTML5 UP
+  html5up.net | @ajlkn
+  Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
+-->
+<html>
+  <head>
+    <title>隨 手 畫 話</title>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+    <link rel="stylesheet" href="assets/css/main.css" />
+    <link rel="stylesheet" href="drawwall.css" />
+    <noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
+
+    <style>
+      /* 小幅補強：首頁 CTA 更醒目 */
+      .cta-row{
+        display:flex;
+        gap: 12px;
+        justify-content:center;
+        flex-wrap:wrap;
+        margin-top: 16px;
+      }
+      .cta-row .button{
+        min-width: 180px;
+      }
+      .badge{
+        display:inline-block;
+        padding: 4px 10px;
+        border-radius: 999px;
+        background: rgba(255,255,255,.18);
+        border: 1px solid rgba(255,255,255,.22);
+        font-size: .9em;
+        letter-spacing: .08em;
+      }
+    
+
+      /* ===== Merge look (Home hero + Draw hero) ===== */
+      body.homepage #header{
+        background:
+          radial-gradient(900px 420px at 20% 20%, rgba(255, 200, 220, .55), transparent 60%),
+          radial-gradient(900px 420px at 80% 30%, rgba(210, 225, 255, .55), transparent 60%),
+          radial-gradient(900px 420px at 50% 92%, rgba(255, 240, 200, .55), transparent 60%);
+      }
+      body.homepage #header:before,
+      body.homepage #header:after{
+        display:none !important; /* remove Helios overlays */
+      }
+      body.homepage #header .inner{
+        padding: 7.5em 0 6.5em 0;
+      }
+      .home-title{
+        letter-spacing: .25em;
+        font-size: clamp(36px, 4vw, 58px);
+        margin: 0 0 .15em 0;
+      }
+      .home-sub{
+        margin: 0 0 1.4em 0;
+        opacity: .72;
+      }
+      .oval-cta{
+        display:flex;
+        gap: 14px;
+        justify-content:center;
+        flex-wrap:wrap;
+        margin-top: 10px;
+      }
+      .oval-cta a{
+        display:inline-block;
+        padding: 16px 34px;
+        border-radius: 999px;
+        font-size: 1.05em;
+        line-height: 1;
+        box-shadow: 0 10px 20px rgba(0,0,0,.12);
+      }
+      .oval-cta a.primary{
+        background: rgba(231, 109, 98, .92) !important;
+        color: #fff !important;
+      }
+      .oval-cta a.secondary{
+        background: rgba(231, 109, 98, .92) !important;
+        color: #fff !important;
+        opacity: .92;
+      }
+      /* Make nav readable on light header */
+      #nav > ul > li > a{
+        color: rgba(0,0,0,.7);
+      }
+      #nav > ul > li.active > a,
+      #nav > ul > li > a:hover{
+        color: rgba(0,0,0,.9);
+      }
+      #nav:before, #nav:after{
+        opacity: .22;
+      }
+
+    
+
+      /* ===== Hero text color tweaks ===== */
+      .home-title a{
+        color: rgba(20,20,20,.86) !important;
+        text-shadow: none !important;
+      }
+      .home-sub{
+        color: rgba(20,20,20,.62) !important;
+      }
+
+    </style>
+  </head>
+
+  <body class="homepage is-preload">
+    <div id="page-wrapper">
+
+      <!-- Header -->
+      <div id="header">
+
+        <!-- Inner -->
+        <div class="inner">
+          <header>
+            <h1 class="home-title"><a href="index.html" id="logo">隨 手 畫 話</a></h1>
+            <hr />
+            <p class="home-sub">畫出你想話的<br/>Drawing Wall / 小畫家 / 作品牆（本機）</p>
+
+            <div class="oval-cta">
+              <a href="#drawing" class="primary">開始畫畫</a>
+              <a href="#banner" class="secondary scrolly">往下看玩法</a>
+            </div>
+          </header>
+        </div>
+
+        <!-- Nav（把模板的導航加回來，並加入 draw.html） -->
+        <nav id="nav">
+          <ul>
+            <li><a href="index.html">首頁</a></li>
+            <li><a href="#drawing">畫畫牆</a></li>
+            <li><a href="#inspiration" class="scrolly">靈感卡</a></li>
+            <li><a href="#footer" class="scrolly">聯絡</a></li>
+          </ul>
+        </nav>
+
+      </div>
+
+      <!-- Banner -->
+      <section id="banner">
+        <header>
+          <h2>把今天的心情，畫成一張圖</h2>
+          <p>
+            這裡是一個「隨手畫話」的畫畫牆：你可以下載作品，也可以上傳到作品牆（本機保存示範）。
+            <br/>
+            先從一筆開始，畫到你覺得「夠了」就好。
+          </p>
+          <p style="margin-top: 18px;">
+            <a href="#drawing" class="button">直接進入小畫家</a>
+          </p>
+        </header>
+      </section>
+
+      <!-- Carousel：改成繪畫靈感 -->
+      <section class="carousel">
+        <div class="reel">
+
+          <article>
+            <a href="#drawing" class="image featured" data-prompt="畫一個「今天的天氣」"><img src="images/pic01.jpg" alt="" /></a>
+            <header>
+              <h3><a href="#drawing">畫一個「今天的天氣」</a data-prompt="畫一個「今天的天氣」"></h3>
+            </header>
+            <p>先用顏色來決定情緒，再用線條補上一點感覺</p>
+          </article>
+
+          <article>
+            <a href="#drawing" class="image featured" data-prompt="畫一個「你想說但沒說的話」"><img src="images/pic02.jpg" alt="" /></a>
+            <header>
+              <h3><a href="#drawing">畫一個「你想說但沒說的話」</a data-prompt="畫一個「你想說但沒說的話」"></h3>
+            </header>
+            <p>不用文字也可以表達一切，讓圖替你說出你所想</p>
+          </article>
+
+          <article>
+            <a href="#drawing" class="image featured" data-prompt="畫一個「給自己」的符號"><img src="images/pic03.jpg" alt="" /></a>
+            <header>
+              <h3><a href="#drawing">畫一個「給自己」的符號</a data-prompt="畫一個「給自己」的符號"></h3>
+            </header>
+            <p>像是護身符、印章、或一個小小的提醒，只為了自己</p>
+          </article>
+
+          <article>
+            <a href="#drawing" class="image featured" data-prompt="兩分鐘速寫挑戰：只用 2 種顏色完成一張圖" data-timer="120"><img src="images/pic04.jpg" alt="" /></a>
+            <header>
+              <h3><a href="#drawing">兩分鐘速寫挑戰</a data-prompt="兩分鐘速寫挑戰：只用 2 種顏色完成一張圖" data-timer="120"></h3>
+            </header>
+            <p>限時 2 分鐘：只用 2 種顏色完成一張圖，相信自己可以</p>
+          </article>
+
+          <article>
+            <a href="#drawing" class="image featured" data-prompt="畫一個「告別」的形狀"><img src="images/pic05.jpg" alt="" /></a>
+            <header>
+              <h3><a href="#drawing">畫一個「告別」的形狀</a data-prompt="畫一個「告別」的形狀"></h3>
+            </header>
+            <p>不用很完整，輪廓就可以是一種儀式。一個點、一條線也能表達</p>
+          </article>
+
+        </div>
+      </section>
+
+      <!-- Features：改成功能與玩法介紹 -->
+      
+      
+<!-- ===== Embedded Draw Wall ===== -->
+<div class="dw">
+<!-- Prompt Modal -->
+  <div id="promptModal" class="modal" aria-hidden="true" role="dialog" aria-label="靈感卡">
+    <div class="modal-backdrop" data-close="1"></div>
+    <div class="modal-card" role="document">
+      <div class="modal-head">
+        <strong>你抽到的靈感題目</strong>
+        <button id="promptClose" type="button" class="icon-btn" aria-label="關閉">✕</button>
+      </div>
+      <div class="modal-body">
+        <div class="prompt-pill">靈感卡</div>
+        <div id="promptText" class="prompt-text">（題目會顯示在這裡）</div>
+        <p class="muted" style="margin-top:10px;">不需要畫得完美，先畫出「第一筆」就好。</p>
+      </div>
+      <div class="modal-actions">
+        <button id="promptGoDraw" type="button" class="primary">去畫畫</button>
+        <button id="promptReroll" type="button">再抽一次</button>
+      </div>
+    </div>
+  </div>
+
+  <main class="wrap">
+    <!-- Inspiration Lottery -->
+    <section id="inspiration" class="panel">
+      <header class="panel-head row">
+        <div>
+          <h2>靈感卡抽抽</h2>
+          <p class="muted">像抽獎一樣抽一張題目卡：抽到就去畫，或再抽一次。</p>
+        </div>
+        <div class="row-actions">
+          <button id="drawPromptBtn" type="button" class="primary">🎲 抽一張</button>
+        </div>
+      </header>
+
+      <div class="prompt-stage" aria-live="polite">
+        <div class="prompt-stage-card">
+          <div class="prompt-stage-title">今日題目（最近一次抽到）</div>
+          <div id="promptLast" class="prompt-stage-text">還沒抽卡。點右上角「抽一張」。</div>
+          <div class="prompt-stage-actions">
+            <button id="goDrawBtn" type="button">去畫畫</button>
+            <button id="rerollBtn" type="button">再抽一次</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Drawing -->
+    <section id="drawing" class="panel">
+      <header class="panel-head row">
+        <div>
+          <h2>小畫家</h2>
+          <p class="muted">支援滑鼠與觸控；下載 PNG；「上傳」會出現在作品牆（本機保存示範）。</p>
+        </div>
+        <div class="row-actions">
+          <button id="openWorksBtn" type="button">🧱 打開作品牆</button>
+        </div>
+      </header>
+
+      <!-- Toolbar -->
+      <div class="toolbar" role="group" aria-label="drawing toolbar">
+        <div class="group">
+          <span class="group-title">色盤</span>
+
+          <!-- 黑白灰 -->
+          <button class="swatch" style="--c:#000000" data-color="#000000" aria-label="黑色"></button>
+          <button class="swatch" style="--c:#444444" data-color="#444444" aria-label="深灰"></button>
+          <button class="swatch" style="--c:#888888" data-color="#888888" aria-label="灰色"></button>
+          <button class="swatch" style="--c:#ffffff; border:2px solid rgba(0,0,0,.25)" data-color="#ffffff" aria-label="白色"></button>
+
+          <!-- 暖色 -->
+          <button class="swatch" style="--c:#ff4d4d" data-color="#ff4d4d" aria-label="紅色"></button>
+          <button class="swatch" style="--c:#ff7a00" data-color="#ff7a00" aria-label="橘色"></button>
+          <button class="swatch" style="--c:#ffb000" data-color="#ffb000" aria-label="琥珀黃"></button>
+          <button class="swatch" style="--c:#ffd93d" data-color="#ffd93d" aria-label="亮黃"></button>
+          <button class="swatch" style="--c:#ff5ca8" data-color="#ff5ca8" aria-label="桃粉"></button>
+          <button class="swatch" style="--c:#ffb7e2" data-color="#ffb7e2" aria-label="粉色"></button>
+
+          <!-- 冷色 -->
+          <button class="swatch" style="--c:#2d7ff9" data-color="#2d7ff9" aria-label="亮藍"></button>
+          <button class="swatch" style="--c:#1b4bd6" data-color="#1b4bd6" aria-label="深藍"></button>
+          <button class="swatch" style="--c:#8bd3dd" data-color="#8bd3dd" aria-label="藍綠"></button>
+          <button class="swatch" style="--c:#2bb673" data-color="#2bb673" aria-label="綠色"></button>
+          <button class="swatch" style="--c:#7bd389" data-color="#7bd389" aria-label="淺綠"></button>
+
+          <!-- 紫系 -->
+          <button class="swatch" style="--c:#6a5acd" data-color="#6a5acd" aria-label="紫色"></button>
+          <button class="swatch" style="--c:#8a4fff" data-color="#8a4fff" aria-label="亮紫"></button>
+        </div>
+
+        <div class="group">
+          <label class="label">
+            自訂色
+            <input id="customColor" type="color" value="#000000" />
+          </label>
+
+          <label class="label">
+            筆粗
+            <select id="brushSize">
+              <option value="2">2</option>
+              <option value="4" selected>4</option>
+              <option value="6">6</option>
+              <option value="8">8</option>
+              <option value="12">12</option>
+              <option value="20">20</option>
+            </select>
+          </label>
+
+          <label class="label">
+            橡皮擦
+            <select id="eraserSize">
+              <option value="6">6</option>
+              <option value="10" selected>10</option>
+              <option value="20">20</option>
+              <option value="30">30</option>
+            </select>
+          </label>
+        </div>
+
+        <div class="group actions">
+          <button id="penBtn" type="button">✏️ 畫筆</button>
+          <button id="eraserBtn" type="button">🩹 橡皮擦</button>
+          <button id="clearBtn" type="button">🧹 清空</button>
+          <button id="downloadBtn" type="button">📥 下載</button>
+          <button id="uploadBtn" type="button" class="primary">⬆️ 上傳</button>
+        </div>
+      </div>
+
+      <!-- Sticky Prompt Note (under toolbar) -->
+      <div id="promptSticky" class="prompt-sticky" aria-live="polite">
+        <span class="prompt-sticky-label">靈感題目</span>
+        <span id="promptStickyText" class="prompt-sticky-text">還沒有抽到題目。</span>
+        <span id="promptTimer" class="prompt-timer" aria-live="polite" style="display:none;"></span>
+      </div>
+
+      <!-- Frame + Canvas -->
+      <div class="frame" aria-label="canvas frame">
+        <canvas id="board" width="900" height="560"></canvas>
+      </div>
+
+      <div class="hint muted"></div>
+    </section>
+
+    <!-- Works (separate / toggleable) -->
+    <section id="worksSection" class="panel works is-collapsed" aria-label="作品牆區塊">
+      <header class="panel-head row">
+        <div>
+          <h2>作品牆（本機）</h2>
+          <p class="muted">你按「上傳」的作品會出現在這裡；只保存在你的瀏覽器。</p>
+        </div>
+        <div class="row-actions">
+          <button id="closeWorksBtn" type="button">↩︎ 回到畫布</button>
+          <button id="clearGalleryBtn" type="button" class="danger">清空作品牆</button>
+        </div>
+      </header>
+
+      <div id="gallery" class="gallery" aria-live="polite"></div>
+    </section>
+  </main>
+
+  
+
+  <script src="./app.js"></script>
+</div>
+<!-- ===== /Embedded Draw Wall ===== -->
+
+<!-- Footer -->
+
+      <div id="footer">
+        <div class="container">
+          <div class="row">
+            <div class="col-12">
+              <section class="contact">
+                <header>
+                  <h3>隨手畫話｜想把它做得更像作品？</h3>
+                </header>
+                <p>下一步可以加：留言一句話、情緒標籤、真正的多人作品牆（後端/雲端）。</p>
+                <ul class="icons">
+                  <li><a href="#" class="icon brands fa-instagram"><span class="label">Instagram</span></a></li>
+                  <li><a href="#" class="icon brands fa-github"><span class="label">GitHub</span></a></li>
+                </ul>
+              </section>
+
+              <div class="copyright">
+                <ul class="menu">
+                  <li>&copy; 隨手畫話. All rights reserved.</li>
+                  <li>Design: HTML5 UP</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Scripts -->
+    <script src="assets/js/jquery.min.js"></script>
+    <script src="assets/js/jquery.dropotron.min.js"></script>
+    <script src="assets/js/jquery.scrolly.min.js"></script>
+    <script src="assets/js/jquery.scrollex.min.js"></script>
+    <script src="assets/js/browser.min.js"></script>
+    <script src="assets/js/breakpoints.min.js"></script>
+    <script src="assets/js/util.js"></script>
+    <script src="assets/js/main.js"></script>
+
+  
+    
+
+      <script src="app.js"></script>
+  
+    <script>
+      (function(){
+        function onReady(fn){
+          if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", fn);
+          else fn();
+        }
+
+        onReady(function(){
+          // Delegate clicks for any element with data-prompt
+          document.body.addEventListener("click", function(e){
+            const a = e.target && e.target.closest ? e.target.closest("[data-prompt]") : null;
+            if (!a) return;
+
+            const prompt = a.getAttribute("data-prompt");
+            const timer = parseInt(a.getAttribute("data-timer") || "0", 10);
+
+            if (window.DrawingWall && typeof window.DrawingWall.setPrompt === "function") {
+              window.DrawingWall.setPrompt(prompt);
+              if (timer > 0 && typeof window.DrawingWall.startTimer === "function") {
+                window.DrawingWall.startTimer(timer);
+              } else if (typeof window.DrawingWall.stopTimer === "function") {
+                window.DrawingWall.stopTimer();
+              }
+            }
+
+            // scroll to canvas
+            const el = document.getElementById("drawing");
+            if (el) el.scrollIntoView({behavior:"smooth", block:"start"});
+
+            // prevent default navigation (some are anchor links)
+            e.preventDefault();
+          });
+        });
+      })();
+    </script>
+
+  </body>
+</html>

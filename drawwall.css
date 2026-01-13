@@ -1,0 +1,306 @@
+.dw{
+  --bg: #faf6ef;
+  --panel: rgba(255,255,255,.86);
+  --ink: #2b2b2b;
+  --muted: rgba(43,43,43,.68);
+  --shadow: 0 12px 30px rgba(0,0,0,.14);
+  --shadow2: 0 8px 18px rgba(0,0,0,.10);
+  --radius: 18px;
+}.dw *{ box-sizing:border-box; }.dw{
+  margin:0;
+  font-family: "Microsoft JhengHei", system-ui, -apple-system, Segoe UI, Roboto, "Noto Sans TC", sans-serif;
+  background: var(--bg);
+  color: var(--ink);
+}.dw .hero{
+  min-height: 52vh;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  padding: 48px 18px;
+  background:
+    radial-gradient(900px 400px at 20% 20%, rgba(255, 200, 220, .55), transparent 60%),
+    radial-gradient(900px 400px at 80% 30%, rgba(210, 225, 255, .55), transparent 60%),
+    radial-gradient(900px 400px at 50% 90%, rgba(255, 240, 200, .55), transparent 60%);
+}.dw .hero-inner{
+  text-align:center;
+  max-width: 860px;
+  padding: 22px;
+}.dw .hero h1{
+  margin: 0 0 8px;
+  letter-spacing: .25em;
+  font-size: clamp(30px, 4vw, 48px);
+}.dw .hero p{
+  margin: 0 0 22px;
+  color: var(--muted);
+  font-size: 1.05rem;
+}.dw .hero-btn{
+  display:inline-block;
+  padding: 10px 18px;
+  border-radius: 999px;
+  background: rgba(255, 205, 225, .9);
+  color: #222;
+  text-decoration:none;
+  box-shadow: var(--shadow2);
+}.dw .hero-btn:hover{ filter: brightness(.97); }.dw .wrap{
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 22px 14px 48px;
+  display:flex;
+  flex-direction:column;
+  gap: 18px;
+}.dw .panel{
+  background: var(--panel);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 18px;
+}.dw .panel-head{
+  margin-bottom: 12px;
+}.dw .panel-head h2{
+  margin: 0 0 6px;
+  font-size: 1.35rem;
+}.dw .muted{
+  margin: 0;
+  color: var(--muted);
+}.dw .hint{
+  margin-top: 10px;
+  font-size: .95rem;
+}.dw .toolbar{
+  display:flex;
+  flex-wrap:wrap;
+  gap: 10px;
+  align-items:center;
+  justify-content:space-between;
+  padding: 12px;
+  border-radius: 14px;
+  background: rgba(255, 230, 242, 0.85);
+  box-shadow: var(--shadow2);
+}.dw .group{
+  display:flex;
+  flex-wrap:wrap;
+  align-items:center;
+  gap: 8px;
+}.dw .group-title{
+  font-size: .95rem;
+  color: rgba(0,0,0,.65);
+  margin-right: 6px;
+}.dw .label{
+  display:flex;
+  align-items:center;
+  gap: 8px;
+  font-size: .95rem;
+}.dw select, .dw input[type="color"]{
+  border-radius: 10px;
+  border: 1px solid rgba(0,0,0,.12);
+  padding: 6px 10px;
+  background: rgba(255,255,255,.9);
+}.dw button{
+  border: 0;
+  padding: 9px 12px;
+  border-radius: 12px;
+  background: rgba(255, 204, 217, .95);
+  cursor:pointer;
+  box-shadow: 0 6px 14px rgba(0,0,0,.10);
+}.dw button:hover{ filter: brightness(.97); }.dw button:active{ transform: translateY(1px); }.dw button.primary{
+  background: rgba(180, 230, 255, .95);
+}.dw button.danger{
+  background: rgba(255, 185, 185, .95);
+}.dw .swatch{
+  width: 26px;
+  height: 26px;
+  border-radius: 999px;
+  background: var(--c);
+  border: 2px solid rgba(255,255,255,.9);
+  padding: 0;
+}.dw .frame{
+  margin-top: 12px;
+  padding: 18px;
+  border-radius: 18px;
+  background:
+    url("https://i.imgur.com/mohS3Jm.jpeg") center/cover no-repeat;
+  box-shadow: var(--shadow);
+}.dw canvas{
+  width: 100%;
+  height: auto;
+  display:block;
+  background: #fff;
+  border-radius: 12px;
+  border: 3px solid #d6b48a;
+  box-shadow: inset 0 0 10px rgba(0,0,0,.12);
+  touch-action: none;
+}.dw .row{
+  display:flex;
+  align-items:flex-start;
+  justify-content:space-between;
+  gap: 12px;
+}.dw .row-actions{
+  display:flex;
+  gap: 10px;
+  align-items:center;
+}.dw .gallery{
+  margin-top: 12px;
+  display:grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 14px;
+}.dw .card{
+  background: rgba(255,255,255,.9);
+  border-radius: 14px;
+  overflow:hidden;
+  box-shadow: var(--shadow2);
+}.dw .card img{
+  width:100%;
+  height:auto;
+  display:block;
+}.dw .card-meta{
+  padding: 10px 12px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap: 8px;
+  font-size: .92rem;
+  color: rgba(0,0,0,.72);
+}.dw .card-meta button{
+  font-size: .85rem;
+  padding: 7px 10px;
+}.dw .footer{
+  text-align:center;
+  padding: 22px 14px;
+  color: rgba(0,0,0,.55);
+}.dw /* ===== Mini Nav ===== */
+.mini-nav{
+  display:flex;
+  gap:10px;
+  justify-content:center;
+  flex-wrap:wrap;
+  margin-top: 6px;
+}.dw /* ===== Works toggle ===== */
+.works.is-collapsed{
+  display:none;
+}.dw /* ===== Prompt Stage ===== */
+.prompt-stage{
+  margin-top: 10px;
+  display:flex;
+  justify-content:center;
+}.dw .prompt-stage-card{
+  width: 100%;
+  max-width: 860px;
+  background: rgba(255,255,255,.9);
+  border-radius: 16px;
+  padding: 14px 14px 12px;
+  box-shadow: var(--shadow2);
+}.dw .prompt-stage-title{
+  font-size: .95rem;
+  color: rgba(0,0,0,.65);
+  margin-bottom: 8px;
+}.dw .prompt-stage-text{
+  font-size: 1.2rem;
+  line-height: 1.5;
+  padding: 10px 12px;
+  border-radius: 14px;
+  background: rgba(250, 246, 239, .9);
+  border: 1px solid rgba(0,0,0,.06);
+}.dw .prompt-stage-actions{
+  display:flex;
+  gap: 10px;
+  justify-content:flex-end;
+  flex-wrap:wrap;
+  margin-top: 10px;
+}.dw .prompt-stage-actions button{
+  font-size: .95rem;
+}.dw /* ===== Modal (Lottery card) ===== */
+.modal{
+  position: fixed;
+  inset: 0;
+  display:none;
+  z-index: 9999;
+}.dw .modal.is-open{
+  display:block;
+}.dw .modal-backdrop{
+  position:absolute;
+  inset:0;
+  background: rgba(0,0,0,.35);
+}.dw .modal-card{
+  position: relative;
+  width: min(560px, calc(100% - 28px));
+  margin: 10vh auto 0;
+  background: rgba(255,255,255,.95);
+  border-radius: 18px;
+  box-shadow: 0 22px 60px rgba(0,0,0,.28);
+  overflow:hidden;
+}.dw .modal-head{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  padding: 12px 14px;
+  border-bottom: 1px solid rgba(0,0,0,.08);
+}.dw .icon-btn{
+  border:0;
+  background: transparent;
+  padding: 8px 10px;
+  border-radius: 10px;
+  cursor:pointer;
+  box-shadow: none;
+}.dw .icon-btn:hover{
+  background: rgba(0,0,0,.06);
+}.dw .modal-body{
+  padding: 16px 14px 6px;
+}.dw .prompt-pill{
+  display:inline-block;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: rgba(180, 230, 255, .45);
+  border: 1px solid rgba(0,0,0,.06);
+  font-size: .9rem;
+  margin-bottom: 10px;
+}.dw .prompt-text{
+  font-size: 1.35rem;
+  line-height: 1.55;
+  padding: 14px 14px;
+  border-radius: 16px;
+  background: rgba(255, 230, 242, 0.55);
+  border: 1px solid rgba(0,0,0,.06);
+}.dw .modal-actions{
+  display:flex;
+  gap: 10px;
+  justify-content:flex-end;
+  flex-wrap:wrap;
+  padding: 12px 14px 14px;
+}
+
+
+/* ===== Sticky Prompt Note (under toolbar) ===== */
+.dw .prompt-sticky{
+  margin-top: 12px;
+  display:flex;
+  align-items:flex-start;
+  gap: 10px;
+  padding: 12px 14px;
+  border-radius: 16px;
+  background: rgba(255, 250, 210, .92);
+  border: 1px solid rgba(0,0,0,.08);
+  box-shadow: 0 8px 18px rgba(0,0,0,.10);
+}
+.dw .prompt-sticky-label{
+  display:inline-block;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: rgba(255, 230, 242, .75);
+  border: 1px solid rgba(0,0,0,.06);
+  font-size: .9rem;
+  white-space: nowrap;
+}
+.dw .prompt-sticky-text{
+  font-size: 1.05rem;
+  line-height: 1.5;
+}
+
+
+/* ===== Timer pill ===== */
+.dw .prompt-timer{
+  margin-left: auto;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: rgba(180, 230, 255, .55);
+  border: 1px solid rgba(0,0,0,.06);
+  font-size: .95rem;
+  white-space: nowrap;
+}
